@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu nhóm</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5faff;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #00aaff;
+        }
+
+        .team-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .member {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .member:hover {
+            transform: translateY(-5px);
+        }
+
+        .member img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        .member h3 {
+            margin: 10px 0 5px;
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        .member p {
+            margin: 0;
+            font-size: 1rem;
+            color: #777;
+        }
+
+        /* PC: grid 3–4 cột */
+        @media (min-width: 1024px) {
+            .team-container {
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Giới thiệu Nhóm</h1>
+    <div class="team-container">
+        <div class="member">
+            <img src="../image/Lab_09_10/Mèo/Meo1.jpg" alt="Thành viên 1">
+            <h3>Nguyễn Văn Meo A</h3>
+            <p>Leader</p>
+        </div>
+        <div class="member">
+            <img src="../image/Lab_09_10/Mèo/Meo2.jpg" alt="Thành viên 2">
+            <h3>Trần Thị Meo B</h3>
+            <p>Designer</p>
+        </div>
+        <div class="member">
+            <img src="../image/Lab_09_10/Mèo/Meo3.jpg" alt="Thành viên 3">
+            <h3>Lê Văn Meo C</h3>
+            <p>Developer</p>
+        </div>
+        <div class="member">
+            <img src="../image/Lab_09_10/Mèo/Meo4.jpg" alt="Thành viên 4">
+            <h3>Phạm Thị Meo D</h3>
+            <p>Tester</p>
+        </div>
+    </div>
+</body>
+
+</html>

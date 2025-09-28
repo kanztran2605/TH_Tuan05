@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Responsive</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        nav {
+            background: #175ea4;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: none;
+            flex-direction: column;
+            gap: 15px;
+            background: #175ea4;
+            position: absolute;
+            top: 60px;
+            right: 20px;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        /* Underline animation */
+        .menu a::after {
+            content: "";
+            position: absolute;
+            width: 0%;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: yellow;
+            transition: width 0.3s ease;
+        }
+
+        .menu a:hover {
+            color: yellow;
+        }
+
+        .menu a:hover::after {
+            width: 100%;
+        }
+
+        .hamburger {
+            font-size: 26px;
+            color: white;
+            cursor: pointer;
+            display: block;
+        }
+
+        /* PC: Hiện full menu ngang, bỏ hamburger */
+        @media (min-width: 1024px) {
+            .menu {
+                display: flex !important;
+                flex-direction: row;
+                gap: 40px;
+                position: static;
+                background: none;
+                padding: 0;
+            }
+
+            .hamburger {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">My Website</div>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+        <div class="menu" id="menu">
+            <a href="index1.html">Trang Giới Thiệu</a>
+            <a href="index2.html">Sản Phẩm Điện Thoại</a>
+            <a href="index8.html">Giới thiệu Nhóm</a>
+            <a href="index7.html">Gửi Phản Hồi</a>
+        </div>
+    </nav>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("menu");
+            menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+        }
+    </script>
+</body>
+
+</html>

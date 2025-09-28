@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Sản Phẩm</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background: #0073b1;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        /* Container landing */
+        .landing {
+            display: flex;
+            flex-direction: column;
+            /* Mobile mặc định: 1 cột */
+            align-items: right;
+            padding: 30px 20px;
+            gap: 20px;
+        }
+
+        .landing img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .content {
+            max-width: 500px;
+            text-align: left;
+        }
+
+        .content h2 {
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .content p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: #ff6600;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            background: #e65500;
+        }
+
+        /* PC: 2 cột */
+        @media (min-width: 1024px) {
+            .landing {
+                flex-direction: row;
+                /* PC: chia 2 cột */
+                justify-content: center;
+                align-items: center;
+                text-align: left;
+            }
+
+            .landing img {
+                max-width: 500px;
+            }
+
+            .content {
+                padding-left: 40px;
+            }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            background: #f1f1f1;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Giới Thiệu Sản Phẩm</h1>
+    </header>
+
+    <main class="landing">
+        <img src="../image/Lab_09_10/Điện thoại/iphone-16-pro-max.jpg" alt="Ảnh sản phẩm">
+
+        <div class="content">
+            <h2>iPhone 16 Pro Max</h2>
+            <p>
+                <b>Màn hình Super Retina XDR 6.9 inch</b> với thiết kế viền mỏng hơn, mang lại trải nghiệm hình ảnh
+                tuyệt vời.<br><br>
+                <b>Chip A18 Pro</b> mạnh mẽ, giúp cải thiện hiệu suất và khả năng xử lý.<br><br>
+                <b>Camera</b> với góc siêu rộng và tính năng zoom quang học, cho phép chụp ảnh chất lượng cao.<br><br>
+                <b>Nút điều khiển camera</b> mới trên thân máy, giúp dễ dàng thao tác hơn.<br><br>
+                <b>Màu sắc</b> đa dạng với các tùy chọn titan đen, titan tự nhiên, titan trắng và titan sa mạc.<br>
+                iPhone 16 Pro Max hứa hẹn sẽ mang đến trải nghiệm người dùng tuyệt vời với những nâng cấp đáng kể này.
+            </p>
+            <a href="#" class="cta-btn">Mua ngay</a>
+        </div>
+    </main>
+
+    <footer>
+        © 2025 Công ty ABC. All rights reserved.
+    </footer>
+</body>
+
+</html>

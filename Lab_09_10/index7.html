@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Liên Hệ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f7fa;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background: #0073b1;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 5vw;
+            /* responsive font */
+        }
+
+        /* Container chính */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+            min-height: 80vh;
+            /* responsive theo chiều cao */
+        }
+
+        /* Form */
+        .form-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-box h2 {
+            text-align: center;
+            color: #0073b1;
+            margin-bottom: 20px;
+            font-size: 2.5vw;
+        }
+
+        form {
+            display: grid;
+            gap: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1em;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        button {
+            padding: 12px;
+            background: #0073b1;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #005f8a;
+        }
+
+        /* Cột bên phải */
+        .info-box {
+            background: #eef6ff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .info-box h2 {
+            margin-bottom: 15px;
+            color: #0073b1;
+            font-size: 2.5vw;
+        }
+
+        .info-box p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+            font-size: 1em;
+        }
+
+        iframe {
+            width: 100%;
+            height: 40vh;
+            border: 0;
+            border-radius: 10px;
+        }
+
+        /* Tablet trở lên: chia 2 cột */
+        @media (min-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            .form-box h2,
+            .info-box h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Liên Hệ Với Chúng Tôi</h1>
+    </header>
+
+    <main class="contact-container">
+        <!-- Form liên hệ -->
+        <div class="form-box">
+            <h2>Form Gửi Phản Hồi</h2>
+            <form>
+                <div>
+                    <label for="name">Họ và tên:</label>
+                    <input type="text" id="name" name="name" placeholder="Nhập họ tên của bạn" required>
+                </div>
+
+                <div>
+                    <label for="email">Email liên hệ:</label>
+                    <input type="email" id="email" name="email" placeholder="Nhập email của bạn" required>
+                </div>
+
+                <div>
+                    <label for="message">Nội dung:</label>
+                    <textarea id="message" name="message" placeholder="Nhập tin nhắn của bạn..." required></textarea>
+                </div>
+
+                <button type="submit">Gửi phản hồi</button>
+            </form>
+        </div>
+
+        <!-- Địa chỉ và bản đồ -->
+        <div class="info-box">
+            <h2>Thông Tin Liên Hệ</h2>
+            <p><strong>Địa chỉ:</strong> 12 Nguyễn Văn Bảo, Gò Vấp, TP. HCM</p>
+            <p><strong>Điện thoại:</strong> 0839 020 605</p>
+            <p><strong>Email:</strong> contact@abc.com</p>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.1665089641987!2d106.6776549746468!3d10.800935289345325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317529292f6d37e7%3A0x2d36dd5db5075e5d!2zMTIgTmd1eeG7hW4gVsSDbiBC4bqvLCBHaMOhIFbhuq1wLCBUaOG7pyBOaMaw4bujbmcsIFZpZXRuYW0!5e0!3m2!1sen!2sus!4v1692852239382!5m2!1sen!2sus"
+                allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </main>
+</body>
+
+</html>
